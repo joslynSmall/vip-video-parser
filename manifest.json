@@ -1,0 +1,20 @@
+{
+  "name": "VIP视频解析",
+  "namespace": "video_vip",
+  "version": "1.9.1",
+  "license": "GPL-3.0-or-later",
+  "author": "joslyn",
+  "builtAt": "2026-12-11T14:33:42.237Z",
+  "testsExecuted": false,
+  "warnings": [],
+  "files": {
+    "vip-video-parser.user.js": {
+      "bytes": 153859,
+      "sha256": "642af86cdb997805fb71f5b645fc02fc102576c3551570187a2901e7e62adbb6"
+    },
+    "README.md": {
+      "bytes": 2346,
+      "sha256": "9447e9d67e1dc287983240d035086e6b3db00bf17d4ca94a568f01f2841fe776"
+    }
+  }
+}
